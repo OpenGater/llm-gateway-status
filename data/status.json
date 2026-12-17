@@ -1,5 +1,5 @@
 {
-  "status": "down",
-  "updated_at": "2026-12-17T16:07:50Z",
-  "message": "Public endpoint state changed: operational -> down."
+  "status": "operational",
+  "updated_at": "2026-12-17T16:13:04Z",
+  "message": "Public endpoint state changed: down -> operational."
 }

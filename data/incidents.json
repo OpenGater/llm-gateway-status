@@ -27,6 +27,13 @@
       "status": "down",
       "title": "Storefront endpoint down",
       "message": "Public endpoint state changed: operational -> down."
+    },
+    {
+      "id": "20261217T161304Z",
+      "time": "2026-12-17T16:13:04Z",
+      "status": "operational",
+      "title": "Storefront endpoint operational",
+      "message": "Public endpoint state changed: down -> operational."
     }
   ]
 }
