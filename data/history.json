@@ -74,6 +74,9 @@
     "2026-12-17": {
       "status": "down",
       "note": "Storefront endpoint down"
+    },
+    "2026-12-18": {
+      "status": "operational"
     }
   }
 }
