@@ -119,6 +119,9 @@
     },
     "2027-01-01": {
       "status": "operational"
+    },
+    "2027-01-02": {
+      "status": "operational"
     }
   }
 }
